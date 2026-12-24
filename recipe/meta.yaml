@@ -3,7 +3,7 @@
 
 package:
   name: r-rms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1cffe91d1c0f984d6c98e73bb09102bbf157f8f77731721cde043dfd43ef53b0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
